@@ -1004,5 +1004,11 @@
     "mode": "report-only",
     "executionCommand": "node scripts/tctbp-run-runtime-advisory.js",
     "comment": "Check whether configured dev server listeners are active before handover. Report-only; never stops processes automatically."
+  },
+  "begin": {
+    "contract": "tctbp-begin/1",
+    "executionCommand": "node scripts/tctbp-run-begin.cjs",
+    "profile": ".github/TCTBP_BEGIN.json",
+    "owner": "TCTBP common core; project-owned capabilities"
   }
 }
